@@ -6,8 +6,9 @@ GUI Scientific Calculator for Picotron
 
 ## How to use ?
 
- - Download calcauldron.p64 and put it somewhere on Picotron drive
- - Run the cart by double clicking
+ - Download `calcauldron.p64.png` from the [latest release](https://github.com/Skalefou/Calcauldron/releases)
+ - Put it anywhere on your Picotron drive
+ - Double-click the cart to run it
 
 ## Status
 
