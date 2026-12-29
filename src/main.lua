@@ -1,9 +1,10 @@
---[[pod_format="raw",created="2026-12-28 21:21:02",modified="2026-12-28 22:47:37",revision=19]]
+--[[pod_format="raw",created="2026-12-28 21:21:02",modified="2026-12-29 17:28:18",revision=21]]
 --[[
 Program : CalCauldron
 File : main.lua
 Author : Skalefou
 Description : GUI Scientific Calculator
+File Description : Manages the general behavior of the program
 Note : Code written by hand
 --]]
 

@@ -1,9 +1,12 @@
---[[pod_format="raw",created="2026-12-28 22:03:30",modified="2026-12-29 17:12:28",revision=16]]
+--[[pod_format="raw",created="2026-12-28 22:03:30",modified="2026-12-29 17:26:55",revision=17]]
 --[[
 Program : CalCauldron
 File : bar.lua
 Author : Skalefou
 Description : GUI Scientific Calculator
+File Description : Manages the calculation and result bar,
+including its GUI appearance and behavior
+
 Note : Code written by hand
 --]]
 
