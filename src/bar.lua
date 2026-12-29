@@ -1,4 +1,4 @@
---[[pod_format="raw",created="2026-12-28 22:03:30",modified="2026-12-29 17:48:04",revision=24]]
+--[[pod_format="raw",created="2026-12-28 22:03:30",modified="2026-12-29 18:21:19",revision=34]]
 --[[
 Program : CalCauldron
 File : bar.lua
@@ -25,6 +25,8 @@ local allowed_chars = {
 	[")"] = true
 }
 
+-- Global functions :
+
 --[[
 Configure the bar
 	- Create the bar and attach it to the GUI
@@ -41,8 +43,16 @@ function create_bar(gui)
 	set_focus_bar()
 		
 	bar.text_callback = function(self, txt)
+		if (txt == "=") submit_request_bar() return
 		if (tonum(txt) or allowed_chars[txt]) return true
 	end
+	
+	bar.key_callback = {
+		["enter"] = function()
+			submit_request_bar()
+			return nil
+		end
+	}
 end
 
 --[[
@@ -50,4 +60,12 @@ Returns keyboard focus to the bar
 --]]
 function set_focus_bar()
 	bar:set_keyboard_focus(true)
+end
+
+--[[
+Orchestrates all the steps between 
+the request ("=" or "Enter") and the result
+--]]
+function submit_request_bar()
+
 end
