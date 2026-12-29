@@ -1,4 +1,4 @@
---[[pod_format="raw",created="2026-12-28 22:03:30",modified="2026-12-29 17:26:55",revision=17]]
+--[[pod_format="raw",created="2026-12-28 22:03:30",modified="2026-12-29 17:48:04",revision=24]]
 --[[
 Program : CalCauldron
 File : bar.lua
@@ -38,8 +38,16 @@ function create_bar(gui)
 		height 		= 15,
 		max_lines 	= 1
 	}
-	
+	set_focus_bar()
+		
 	bar.text_callback = function(self, txt)
 		if (tonum(txt) or allowed_chars[txt]) return true
 	end
+end
+
+--[[
+Returns keyboard focus to the bar
+--]]
+function set_focus_bar()
+	bar:set_keyboard_focus(true)
 end

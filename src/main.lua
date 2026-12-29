@@ -1,4 +1,4 @@
---[[pod_format="raw",created="2026-12-28 21:21:02",modified="2026-12-29 17:28:18",revision=21]]
+--[[pod_format="raw",created="2026-12-28 21:21:02",modified="2026-12-29 17:51:56",revision=26]]
 --[[
 Program : CalCauldron
 File : main.lua
@@ -21,7 +21,9 @@ function _init()
 	}
 	
 	gui = create_gui()
+	
 	create_bar(gui)
+	gui.click = set_focus_bar
 end
 
 function _draw()
